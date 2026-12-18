@@ -27,7 +27,7 @@ jobs:
           git config --global user.email "actions@github.com"
           
           # Try to merge - this will fail if there are conflicts
-          git checkout repo
-          git merge upstream/repo --no-ff --no-edit --strategy-option=theirs
+          git checkout master
+          git merge upstream/master --no-ff --no-edit --strategy-option=theirs
       - name: Push changes
-        run: git push origin repo
+        run: git push origin master
